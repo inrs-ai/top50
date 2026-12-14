@@ -3,7 +3,7 @@ agents:
 
 steps:
   - label: ":snake: Monthly Tickers Update"
-    if: build.source == "schedule" || build.source == "ui"
+    if: (build.source == "schedule" || build.source == "ui") && build.env("RUN_MODE") == "monthly"
     command: sh .buildkite/monthly.sh
     plugins:
       - docker#v5.15.0:
@@ -12,3 +12,26 @@ steps:
           environment:
             - GITHUB_TOKEN
             - BUILDKITE_BRANCH
+
+  - label: ":snake: Market Pulse Daily Email"
+    if: (build.source == "schedule" || build.source == "ui") && build.env("RUN_MODE") == "daily"
+    command: sh .buildkite/daily.sh
+    plugins:
+      - docker#v5.15.0:
+          image: python:3.15
+          always-pull: true
+          environment:
+            - GITHUB_TOKEN
+            - RESEND_API_KEY
+            - TO_EMAIL
+            - FROM_EMAIL
+            - GEMINI_API_KEY
+            - NEWSDATA_API_KEY
+            - BUILDKITE_BRANCH
+    secrets:
+      - GITHUB_TOKEN
+      - RESEND_API_KEY
+      - TO_EMAIL
+      - FROM_EMAIL
+      - GEMINI_API_KEY
+      - NEWSDATA_API_KEY
