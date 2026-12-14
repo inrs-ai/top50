@@ -1,0 +1,14 @@
+agents:
+  queue: linux-small
+
+steps:
+  - label: ":snake: Monthly Tickers Update"
+    if: build.source == "schedule" || build.source == "ui"
+    command: sh .buildkite/monthly.sh
+    plugins:
+      - docker#v5.15.0:
+          image: python:3.15
+          always-pull: true
+          environment:
+            - GITHUB_TOKEN
+            - BUILDKITE_BRANCH
