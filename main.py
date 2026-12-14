@@ -276,7 +276,7 @@ def call_llm_analysis(df, news_headlines, max_retries=3):
 
 要求：
 1. **使用 Markdown 格式**（使用 ### 作为小标题，**加粗**重点，- 列表项）；
-2. 结构清晰，语言专业简练，中文撰写，字数 1200 字以内。
+2. 结构清晰，语言专业简练，简体中文撰写，字数 3000 字以内。
 """
 
     payload = {
