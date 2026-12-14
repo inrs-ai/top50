@@ -17,6 +17,7 @@ import json
 import os
 import sys
 import shutil
+import re
 from io import StringIO
 from datetime import datetime
 
@@ -79,7 +80,8 @@ def fetch_top_n_from_cmc(n: int = TOP_N) -> list:
 
     results = []
     for name_tag, code_tag in zip(name_tags, code_tags):
-        symbol = code_tag.get_text(strip=True)
+        raw_symbol = code_tag.get_text(" ", strip=True)
+        symbol = re.sub(r"^\s*\d+\s*", "", raw_symbol)
         name = name_tag.get_text(strip=True)
         if symbol and name:
             results.append({"symbol": symbol, "name": name})
