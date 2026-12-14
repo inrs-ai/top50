@@ -12,6 +12,8 @@ steps:
           environment:
             - GITHUB_TOKEN
             - BUILDKITE_BRANCH
+    secrets:
+      - GITHUB_TOKEN
 
   - label: ":snake: Market Pulse Daily Email"
     if: (build.source == "schedule" || build.source == "ui") && build.env("RUN_MODE") == "daily"
