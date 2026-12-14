@@ -1,252 +1,252 @@
 [
   {
-    "symbol": "1AAPL",
+    "symbol": "AAPL",
     "name": "Apple",
-    "industry": ""
+    "industry": "Technology Hardware, Storage & Peripherals"
   },
   {
-    "symbol": "2MSFT",
+    "symbol": "MSFT",
     "name": "Microsoft",
-    "industry": ""
+    "industry": "Systems Software"
   },
   {
-    "symbol": "3GOOG",
+    "symbol": "GOOG",
     "name": "Alphabet (Google)",
-    "industry": ""
+    "industry": "Interactive Media & Services"
   },
   {
-    "symbol": "4NVDA",
+    "symbol": "NVDA",
     "name": "NVIDIA",
-    "industry": ""
+    "industry": "Semiconductors"
   },
   {
-    "symbol": "5AMZN",
+    "symbol": "AMZN",
     "name": "Amazon",
-    "industry": ""
+    "industry": "Broadline Retail"
   },
   {
-    "symbol": "6SPCX",
+    "symbol": "SPCX",
     "name": "SpaceX",
     "industry": ""
   },
   {
-    "symbol": "7META",
+    "symbol": "META",
     "name": "Meta Platforms (Facebook)",
-    "industry": ""
+    "industry": "Interactive Media & Services"
   },
   {
-    "symbol": "8AVGO",
+    "symbol": "AVGO",
     "name": "Broadcom",
-    "industry": ""
+    "industry": "Semiconductors"
   },
   {
-    "symbol": "9ANT",
+    "symbol": "ANT",
     "name": "Anthropic",
     "industry": ""
   },
   {
-    "symbol": "10TSLA",
+    "symbol": "TSLA",
     "name": "Tesla",
-    "industry": ""
+    "industry": "Automobile Manufacturers"
   },
   {
-    "symbol": "11LLY",
+    "symbol": "LLY",
     "name": "Eli Lilly",
-    "industry": ""
+    "industry": "Pharmaceuticals"
   },
   {
-    "symbol": "12BRK-B",
+    "symbol": "BRK-B",
     "name": "Berkshire Hathaway",
-    "industry": ""
+    "industry": "Multi-Sector Holdings"
   },
   {
-    "symbol": "13WMT",
+    "symbol": "WMT",
     "name": "Walmart",
-    "industry": ""
+    "industry": "Consumer Staples Merchandise Retail"
   },
   {
-    "symbol": "14MU",
+    "symbol": "MU",
     "name": "Micron Technology",
-    "industry": ""
+    "industry": "Semiconductors"
   },
   {
-    "symbol": "15JPM",
+    "symbol": "JPM",
     "name": "JPMorgan Chase",
-    "industry": ""
+    "industry": "Diversified Banks"
   },
   {
-    "symbol": "16V",
+    "symbol": "V",
     "name": "Visa",
-    "industry": ""
+    "industry": "Transaction & Payment Processing Services"
   },
   {
-    "symbol": "17AMD",
+    "symbol": "AMD",
     "name": "AMD",
-    "industry": ""
+    "industry": "Semiconductors"
   },
   {
-    "symbol": "18XOM",
+    "symbol": "XOM",
     "name": "Exxon Mobil",
-    "industry": ""
+    "industry": "Integrated Oil & Gas"
   },
   {
-    "symbol": "19JNJ",
+    "symbol": "JNJ",
     "name": "Johnson & Johnson",
-    "industry": ""
+    "industry": "Pharmaceuticals"
   },
   {
-    "symbol": "20MA",
+    "symbol": "MA",
     "name": "Mastercard",
-    "industry": ""
+    "industry": "Transaction & Payment Processing Services"
   },
   {
-    "symbol": "21ABBV",
+    "symbol": "ABBV",
     "name": "AbbVie",
-    "industry": ""
+    "industry": "Biotechnology"
   },
   {
-    "symbol": "22COST",
+    "symbol": "COST",
     "name": "Costco",
-    "industry": ""
+    "industry": "Consumer Staples Merchandise Retail"
   },
   {
-    "symbol": "23CSCO",
+    "symbol": "CSCO",
     "name": "Cisco",
-    "industry": ""
+    "industry": "Communications Equipment"
   },
   {
-    "symbol": "24PLTR",
+    "symbol": "PLTR",
     "name": "Palantir",
-    "industry": ""
+    "industry": "Application Software"
   },
   {
-    "symbol": "25KO",
+    "symbol": "KO",
     "name": "Coca-Cola",
-    "industry": ""
+    "industry": "Soft Drinks & Non-alcoholic Beverages"
   },
   {
-    "symbol": "26PG",
+    "symbol": "PG",
     "name": "Procter & Gamble",
-    "industry": ""
+    "industry": "Personal Care Products"
   },
   {
-    "symbol": "27CVX",
+    "symbol": "CVX",
     "name": "Chevron",
-    "industry": ""
+    "industry": "Integrated Oil & Gas"
   },
   {
-    "symbol": "28PANW",
+    "symbol": "PANW",
     "name": "Palo Alto Networks",
-    "industry": ""
+    "industry": "Systems Software"
   },
   {
-    "symbol": "29GE",
+    "symbol": "GE",
     "name": "General Electric",
-    "industry": ""
+    "industry": "Aerospace & Defense"
   },
   {
-    "symbol": "30HD",
+    "symbol": "HD",
     "name": "Home Depot",
-    "industry": ""
+    "industry": "Home Improvement Retail"
   },
   {
-    "symbol": "31MRK",
+    "symbol": "MRK",
     "name": "Merck",
-    "industry": ""
+    "industry": "Pharmaceuticals"
   },
   {
-    "symbol": "32BAC",
+    "symbol": "BAC",
     "name": "Bank of America",
-    "industry": ""
+    "industry": "Diversified Banks"
   },
   {
-    "symbol": "33UNH",
+    "symbol": "UNH",
     "name": "UnitedHealth",
-    "industry": ""
+    "industry": "Managed Health Care"
   },
   {
-    "symbol": "34ORCL",
+    "symbol": "ORCL",
     "name": "Oracle",
-    "industry": ""
+    "industry": "Application Software"
   },
   {
-    "symbol": "35INTC",
+    "symbol": "INTC",
     "name": "Intel",
-    "industry": ""
+    "industry": "Semiconductors"
   },
   {
-    "symbol": "36PM",
+    "symbol": "PM",
     "name": "Philip Morris International",
-    "industry": ""
+    "industry": "Tobacco"
   },
   {
-    "symbol": "37RTX",
+    "symbol": "RTX",
     "name": "RTX",
-    "industry": ""
+    "industry": "Aerospace & Defense"
   },
   {
-    "symbol": "38IBM",
+    "symbol": "IBM",
     "name": "IBM",
-    "industry": ""
+    "industry": "IT Consulting & Other Services"
   },
   {
-    "symbol": "39AMGN",
+    "symbol": "AMGN",
     "name": "Amgen",
-    "industry": ""
+    "industry": "Biotechnology"
   },
   {
-    "symbol": "40NFLX",
+    "symbol": "NFLX",
     "name": "Netflix",
-    "industry": ""
+    "industry": "Movies & Entertainment"
   },
   {
-    "symbol": "41MS",
+    "symbol": "MS",
     "name": "Morgan Stanley",
-    "industry": ""
+    "industry": "Investment Banking & Brokerage"
   },
   {
-    "symbol": "42TXN",
+    "symbol": "TXN",
     "name": "Texas Instruments",
-    "industry": ""
+    "industry": "Semiconductors"
   },
   {
-    "symbol": "43TMO",
+    "symbol": "TMO",
     "name": "Thermo Fisher Scientific",
-    "industry": ""
+    "industry": "Life Sciences Tools & Services"
   },
   {
-    "symbol": "44AMAT",
+    "symbol": "AMAT",
     "name": "Applied Materials",
-    "industry": ""
+    "industry": "Semiconductor Materials & Equipment"
   },
   {
-    "symbol": "45CAT",
+    "symbol": "CAT",
     "name": "Caterpillar",
-    "industry": ""
+    "industry": "Construction Machinery & Heavy Transportation Equipment"
   },
   {
-    "symbol": "46ANET",
+    "symbol": "ANET",
     "name": "Arista Networks",
-    "industry": ""
+    "industry": "Communications Equipment"
   },
   {
-    "symbol": "47CRWD",
+    "symbol": "CRWD",
     "name": "CrowdStrike",
-    "industry": ""
+    "industry": "Systems Software"
   },
   {
-    "symbol": "48GS",
+    "symbol": "GS",
     "name": "Goldman Sachs",
-    "industry": ""
+    "industry": "Investment Banking & Brokerage"
   },
   {
-    "symbol": "49LRCX",
+    "symbol": "LRCX",
     "name": "Lam Research",
-    "industry": ""
+    "industry": "Semiconductor Materials & Equipment"
   },
   {
-    "symbol": "50WFC",
+    "symbol": "WFC",
     "name": "Wells Fargo",
-    "industry": ""
+    "industry": "Diversified Banks"
   }
 ]
